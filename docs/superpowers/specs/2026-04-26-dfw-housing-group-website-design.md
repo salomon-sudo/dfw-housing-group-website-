@@ -83,9 +83,15 @@ A shared **Navbar** and **Footer** appear on every page.
 ### Spacing
 
 - **Section vertical padding:** 100px top and bottom
-- **Container horizontal padding:** 48px (desktop)
+- **Container horizontal padding:** 48px (desktop), 24px (mobile)
 - **Card gap:** 24–28px
 - **Card internal padding:** 28–36px
+
+### Responsive Breakpoints
+
+- **Desktop:** ≥1024px — full multi-column layouts
+- **Tablet:** 640–1023px — 2-column grids, reduced padding
+- **Mobile:** <640px — single-column, stacked nav (hamburger menu)
 
 ### Border Radius
 
@@ -152,7 +158,7 @@ Every section opens with:
 1. **Navbar**
 2. **Page hero** — short dark hero with page title (reuse hero pattern at reduced height ~60px padding)
 3. **Mission / Focus / Values** — 3-column card grid
-4. **Company story** — 2-column layout: text block (left) + accent image or stats (right)
+4. **Company story** — 2-column layout: text block (left) + company stats block (right) showing key metrics (capital deployed, projects, market)
 5. **Dark CTA banner** — "Ready to invest with us?" with "Get Started" button
 6. **Footer**
 

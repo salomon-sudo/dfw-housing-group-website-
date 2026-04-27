@@ -29,7 +29,7 @@ export default function ContactPage() {
             </p>
             <h3 className="text-gray-900 text-xl font-bold mb-3">Prefer to reach out directly?</h3>
             <p className="text-gray-500 text-sm leading-relaxed mb-8">
-              Call or email us — we're happy to answer questions and walk you through current opportunities.
+              Call or email us — we&apos;re happy to answer questions and walk you through current opportunities.
             </p>
 
             <a

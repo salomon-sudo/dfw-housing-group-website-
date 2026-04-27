@@ -72,7 +72,7 @@ export default function ContactForm() {
     return (
       <div className="bg-teal-50 border border-teal-200 rounded-xl p-8 text-center">
         <p className="text-teal-700 font-bold text-lg mb-2">Message sent!</p>
-        <p className="text-teal-600 text-sm">We'll be in touch within 1 business day.</p>
+        <p className="text-teal-600 text-sm">We&apos;ll be in touch within 1 business day.</p>
       </div>
     );
   }

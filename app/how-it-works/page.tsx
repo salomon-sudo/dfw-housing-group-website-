@@ -107,7 +107,7 @@ export default function HowItWorksPage() {
         <div className="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-6">
           <div>
             <h2 className="text-white text-2xl font-bold mb-2">Ready to take the next step?</h2>
-            <p className="text-gray-400 text-sm">Reach out and we'll walk you through current opportunities.</p>
+            <p className="text-gray-400 text-sm">Reach out and we&apos;ll walk you through current opportunities.</p>
           </div>
           <Button href="/contact" variant="primary" className="flex-shrink-0">
             Contact Us

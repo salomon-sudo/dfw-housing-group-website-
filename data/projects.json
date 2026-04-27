@@ -1,0 +1,62 @@
+[
+  {
+    "id": "proj-001",
+    "title": "Single-Family Renovation",
+    "type": "fix-flip",
+    "location": "Dallas, TX",
+    "year": 2024,
+    "roi": 35,
+    "image": "/portfolio/placeholder.jpg",
+    "description": "Full renovation of a single-family home in Dallas, delivered on time and on budget."
+  },
+  {
+    "id": "proj-002",
+    "title": "Multifamily Acquisition",
+    "type": "multifamily",
+    "location": "Fort Worth, TX",
+    "year": 2024,
+    "roi": 28,
+    "image": "/portfolio/placeholder.jpg",
+    "description": "Acquisition and stabilization of a 4-unit multifamily property in Fort Worth."
+  },
+  {
+    "id": "proj-003",
+    "title": "Fix & Flip — Brockbank Dr",
+    "type": "fix-flip",
+    "location": "Dallas, TX",
+    "year": 2023,
+    "roi": 51,
+    "image": "/portfolio/placeholder.jpg",
+    "description": "Strategic purchase below market value with targeted cosmetic improvements."
+  },
+  {
+    "id": "proj-004",
+    "title": "Single-Family — Cedar Hill",
+    "type": "single-family",
+    "location": "Cedar Hill, TX",
+    "year": 2023,
+    "roi": 72,
+    "image": "/portfolio/placeholder.jpg",
+    "description": "High-ROI single-family rehab completed in under 60 days."
+  },
+  {
+    "id": "proj-005",
+    "title": "Multifamily Airbnb Conversion",
+    "type": "multifamily",
+    "location": "Euless, TX",
+    "year": 2023,
+    "roi": 56,
+    "image": "/portfolio/placeholder.jpg",
+    "description": "Converted a residential property into a high-performing short-term rental asset."
+  },
+  {
+    "id": "proj-006",
+    "title": "Fix & Flip — Denton",
+    "type": "fix-flip",
+    "location": "Denton, TX",
+    "year": 2022,
+    "roi": 42,
+    "image": "/portfolio/placeholder.jpg",
+    "description": "Full gut renovation in a high-demand Denton neighborhood."
+  }
+]

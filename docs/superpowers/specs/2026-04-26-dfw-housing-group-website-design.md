@@ -151,7 +151,7 @@ Every section opens with:
 5. **Portfolio teaser** — 3 project cards with photo placeholder, title, location. "View Full Portfolio →" outline button
 6. **Footer**
 
-> All numeric stats (capital deployed, project count, returns) are placeholders — owner to provide real figures.
+> **ACTION REQUIRED:** Numeric stats (capital deployed, project count, avg. return) are placeholders. The Lima One Financing spreadsheets on file are blank templates — owner to provide real figures before launch.
 
 ### About (`/about`)
 
@@ -173,11 +173,13 @@ Every section opens with:
    - Step 2: Review Available Deals
    - Step 3: Sign & Fund
    - Step 4: Receive Returns
-4. **FAQ items** (owner to provide answers):
-   - What is the minimum investment?
-   - Do I need to be accredited?
-   - How are returns paid out?
-   - How long are projects typically?
+4. **FAQ items:**
+   - **What is the minimum investment?** — Minimum investment amounts vary by deal. Contact us to learn about current opportunities and thresholds.
+   - **Do I need to be accredited?** — No. DFW Housing Group works with both accredited and non-accredited investors. Some deals may have different eligibility requirements — our team will walk you through the details.
+   - **How are returns paid out?** — Returns are distributed at project completion. You will receive regular progress updates throughout the project lifecycle, and your principal plus returns are paid out once the property is sold or refinanced.
+   - **How long are projects typically?** — Most of our residential projects run 6–18 months depending on the scope — from a focused fix-and-flip to a full multifamily acquisition. We provide a projected timeline for every deal.
+   - **Is my investment secure?** — All investments are backed by the underlying real estate asset. As a lender or equity partner, your capital is tied to a physical property in the DFW market. We provide full transparency on each deal's structure and risk profile before you commit.
+   - **How do I get started?** — Simply reach out via our contact form or email us at info@DFWHG.com. We'll schedule a quick intro call to understand your goals and share current opportunities.
 5. **CTA banner** — link to Contact
 6. **Footer**
 
@@ -201,8 +203,8 @@ Every section opens with:
 1. **Navbar**
 2. **Page hero** — short, dark
 3. **Split layout:**
-   - Left: contact form (First Name, Last Name, Email, Investor Type dropdown [Accredited / Non-Accredited], Message). Submits via Formspree.
-   - Right: "Schedule a Call" panel — teal-tinted card with Calendly link or button
+   - Left: contact form (First Name, Last Name, Email, Investor Type dropdown [Accredited / Non-Accredited], Message). Submits via Formspree to **info@DFWHG.com**.
+   - Right: "Schedule a Call" panel — teal-tinted card with phone/email CTA (no Calendly). Shows email `info@DFWHG.com` and a "Send Us an Email" button that opens `mailto:info@DFWHG.com`.
 4. **Footer**
 
 ---
@@ -243,7 +245,7 @@ Filter chips map to the `type` field: `fix-flip`, `multifamily`, `single-family`
 ## 10. Deployment
 
 - Repo: local → push to GitHub → connect to Vercel
-- Custom domain: owner to provide domain name
+- Custom domain: **DFWHG.com** (already owned)
 - Environment variable: `NEXT_PUBLIC_FORMSPREE_ID` — Formspree form ID for contact form
 
 ---

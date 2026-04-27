@@ -151,7 +151,12 @@ Every section opens with:
 5. **Portfolio teaser** — 3 project cards with photo placeholder, title, location. "View Full Portfolio →" outline button
 6. **Footer**
 
-> **ACTION REQUIRED:** Numeric stats (capital deployed, project count, avg. return) are placeholders. The Lima One Financing spreadsheets on file are blank templates — owner to provide real figures before launch.
+> **Real stats from Track Record (3).xlsx — 49 completed projects:**
+> - Capital Deployed: **$9M+** ($8,981,316 total purchase + rehab)
+> - Projects Completed: **49+**
+> - Avg ROI per Deal: **35%** (total profit ÷ total capital per project)
+> - Avg Hold Time: **6 months** (179 days average)
+> - Total Profit Generated: $2,835,793
 
 ### About (`/about`)
 
@@ -204,7 +209,7 @@ Every section opens with:
 2. **Page hero** — short, dark
 3. **Split layout:**
    - Left: contact form (First Name, Last Name, Email, Investor Type dropdown [Accredited / Non-Accredited], Message). Submits via Formspree to **info@DFWHG.com**.
-   - Right: "Schedule a Call" panel — teal-tinted card with phone/email CTA (no Calendly). Shows email `info@DFWHG.com` and a "Send Us an Email" button that opens `mailto:info@DFWHG.com`.
+   - Right: "Get In Touch" panel — teal-tinted card with phone and email CTA. Shows phone **(940) 222-2384** and email **info@DFWHG.com**. Buttons: `tel:9402222384` and `mailto:info@DFWHG.com`.
 4. **Footer**
 
 ---

@@ -1842,9 +1842,60 @@ git commit -m "chore: fix type errors and lint warnings, clean build"
 
 ---
 
-## Task 15: Deployment to Vercel
+## Task 15: Deployment to Netlify
 
-- [ ] **Step 1: Push repository to GitHub**
+- [ ] **Step 1: Configure Next.js for static export**
+
+Update `next.config.ts` to enable static export (required for Netlify's static hosting):
+
+```typescript
+import type { NextConfig } from 'next';
+
+const nextConfig: NextConfig = {
+  output: 'export',
+  images: {
+    unoptimized: true,
+  },
+};
+
+export default nextConfig;
+```
+
+- [ ] **Step 2: Add Netlify configuration**
+
+Create `netlify.toml` at the project root:
+
+```toml
+[build]
+  command = "npm run build"
+  publish = "out"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+```
+
+- [ ] **Step 3: Set up Formspree**
+
+1. Go to formspree.io, create a free account
+2. Create new form → set email to `info@DFWHG.com`
+3. Copy the form ID (e.g., `xpzgkwqr`)
+4. Create `.env.local` (already in `.gitignore`):
+
+```
+NEXT_PUBLIC_FORMSPREE_ID=your_form_id_here
+```
+
+- [ ] **Step 4: Verify static build locally**
+
+```bash
+npm run build
+```
+
+Expected: `out/` directory created with static HTML files. Check that `out/index.html`, `out/about/index.html`, etc. exist.
+
+- [ ] **Step 5: Push repository to GitHub**
 
 Go to github.com, create a new private repository named `dfw-housing-group-website`, then:
 
@@ -1853,35 +1904,30 @@ git remote add origin https://github.com/YOUR_USERNAME/dfw-housing-group-website
 git push -u origin master
 ```
 
-- [ ] **Step 2: Connect to Vercel**
+- [ ] **Step 6: Connect to Netlify**
 
-1. Go to vercel.com and sign in (or create a free account)
-2. Click "Add New Project"
-3. Import the `dfw-housing-group-website` GitHub repository
-4. Framework preset: Next.js (auto-detected)
+1. Go to netlify.com and sign in to your existing account
+2. Click "Add new site" → "Import an existing project"
+3. Connect to GitHub → select `dfw-housing-group-website`
+4. Build settings (auto-detected from `netlify.toml`):
+   - Build command: `npm run build`
+   - Publish directory: `out`
 5. Add environment variable: `NEXT_PUBLIC_FORMSPREE_ID` = your Formspree form ID
-6. Click "Deploy"
+6. Click "Deploy site"
 
-Expected: Vercel assigns a URL like `dfw-housing-group-website.vercel.app`
+Expected: Netlify assigns a URL like `dfw-housing-group-website.netlify.app`
 
-- [ ] **Step 3: Connect DFWHG.com domain**
+- [ ] **Step 7: Connect DFWHG.com domain**
 
-1. In Vercel project → Settings → Domains
+1. In Netlify: Site settings → Domain management → Add custom domain
 2. Add `DFWHG.com` and `www.DFWHG.com`
-3. Vercel will show DNS records to add. Log in to your domain registrar (where DFWHG.com is registered) and add:
-   - A record: `@` → Vercel's IP (shown in Vercel dashboard)
-   - CNAME record: `www` → `cname.vercel-dns.com`
+3. Netlify will show DNS records. Log in to your domain registrar and update:
+   - A record: `@` → Netlify's load balancer IP (shown in Netlify dashboard)
+   - CNAME record: `www` → your site's Netlify subdomain (e.g., `dfw-housing-group-website.netlify.app`)
 4. Wait for DNS propagation (5–30 minutes)
+5. Enable HTTPS: Netlify → Domain management → HTTPS → Verify DNS → Enable
 
-- [ ] **Step 4: Set up Formspree**
-
-1. Go to formspree.io, create a free account
-2. Create new form → set email to `info@DFWHG.com`
-3. Copy the form ID (e.g., `xpzgkwqr`)
-4. In Vercel: Settings → Environment Variables → add `NEXT_PUBLIC_FORMSPREE_ID` = your form ID
-5. Trigger a redeploy in Vercel
-
-- [ ] **Step 5: Smoke test the live site**
+- [ ] **Step 8: Smoke test the live site**
 
 1. Open https://DFWHG.com
 2. Navigate through all 5 pages

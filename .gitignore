@@ -1,0 +1,5 @@
+.worktrees/
+.env.local
+node_modules/
+out/
+.next/

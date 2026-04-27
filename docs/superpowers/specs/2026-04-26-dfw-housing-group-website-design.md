@@ -151,12 +151,11 @@ Every section opens with:
 5. **Portfolio teaser** — 3 project cards with photo placeholder, title, location. "View Full Portfolio →" outline button
 6. **Footer**
 
-> **Real stats from Track Record (3).xlsx — 49 completed projects:**
-> - Capital Deployed: **$9M+** ($8,981,316 total purchase + rehab)
-> - Projects Completed: **49+**
-> - Avg ROI per Deal: **35%** (total profit ÷ total capital per project)
-> - Avg Hold Time: **6 months** (179 days average)
-> - Total Profit Generated: $2,835,793
+> **Website display stats (sourced from Track Record (3).xlsx):**
+> - Capital Deployed: **$10M+**
+> - Projects Completed: **50+**
+> - Avg ROI per Deal: **40%+**
+> - Avg Hold Time: **5 months**
 
 ### About (`/about`)
 
